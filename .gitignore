@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.quarto/
+__pycache__/
+Thumbs.db
+.DS_Store

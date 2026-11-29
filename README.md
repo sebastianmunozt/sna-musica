@@ -8,17 +8,58 @@ Dos clases para introducir el análisis de redes sociales (SNA) en la investigac
 
 | Clase | Fecha | Contenidos | Materiales |
 |:---:|:---|:---|:---|
-| **1** | Lunes **23 de noviembre de 2026** | Música urbana chilena: categorías y redes. Mundos musicales, cooperación y convenciones. Capital social, gustos y homofilia. Conceptos básicos del SNA. | [📑 Presentación](https://sebastianmunozt.github.io/sna-musica/clases/clase-1.html) |
-| **2** | Lunes **30 de noviembre de 2026** | Visualización de redes completas y egocéntricas. Medidas de red y centralidad. Homofilia. Comunidades con Louvain y Leiden. Ejercicios en R. | [📑 Presentación](https://sebastianmunozt.github.io/sna-musica/clases/clase-2.html) · 💻 Google Colab: enlace pendiente · [📓 Cuaderno de respaldo](cuadernos/clase_mu_ch_principiantes.ipynb) · [📊 Base mu-ch](datos/base_mu_ch_binaria.xlsx?raw=true) · [📊 Red egocéntrica ficticia](datos/ego_pablo_ficticio.xlsx?raw=true) |
+| **1** | Lunes **23 de noviembre de 2026** | Música urbana chilena: categorías y redes. Mundos musicales, cooperación y convenciones. Capital social, gustos y homofilia. Conceptos básicos del SNA. | [Ver presentación](https://sebastianmunozt.github.io/sna-musica/clases/clase-1.html) · [Descargar HTML](clases/clase-1.html?raw=true) |
+| **2** | Lunes **30 de noviembre de 2026** | Bases de redes y R básico. Grafos completos y egocentrados. Componentes, grado medio y densidad. Centralidades. Homofilia por país, generación y género. Comunidades Leiden y contraste con Louvain. Comparación de P1 y P2. | [Ver presentación](https://sebastianmunozt.github.io/sna-musica/clases/clase-2.html) · [Descargar HTML](clases/clase-2.html?raw=true) · [Cuadernos](#cuadernos-de-la-clase-2) · [Bases de datos](#bases-de-datos) |
+
+## Cuadernos de la clase 2
+
+Dos versiones de la misma clase: la resuelta permite revisar el código y sus resultados; la versión para completar mantiene las consignas y deja espacios mínimos en los ejercicios de P2. Las comparaciones incluyen preguntas de interpretación.
+
+| Versión | Descargar cuaderno (.ipynb) | Ejecutar online en Colab |
+|:---|:---|:---|
+| **Resuelta** | [Descargar cuaderno resuelto](cuadernos/clase-2-resuelto.ipynb?raw=true) | **Enlace pendiente** |
+| **Para completar** | [Descargar cuaderno para completar](cuadernos/clase-2-para-completar.ipynb?raw=true) | **Enlace pendiente** |
+
+Los dos enlaces online se añadirán cuando estén disponibles las copias de Google Colab. Las descargas ya están incluidas en el repositorio.
+
+## Bases de datos
+
+Ambos cuadernos utilizan estos mismos archivos. Descárgalos sin cambiar sus nombres:
+
+| Base | Descargar Excel | Contenido |
+|:---|:---|:---|
+| **Sociocéntrica: colaboraciones mu-ch** | [base_mu_ch_binaria.xlsx](datos/base_mu_ch_binaria.xlsx?raw=true) | Nodos, atributos y vínculos de dos periodos. Red completa dentro del universo delimitado: cada vínculo representa al menos una canción compartida. |
+| **Egocéntrica ficticia: Pablo Chill-e** | [ego_pablo_ficticio.xlsx](datos/ego_pablo_ficticio.xlsx?raw=true) | Ego, alters, funciones y relaciones entre alters en dos momentos. Todos los contactos y vínculos son inventados; se utiliza para construir y visualizar grafos. |
+
+La clase conserva vínculos **binarios y no dirigidos**. La recodificación de generaciones en cinco cohortes se realiza dentro del cuaderno y conserva la variable original. El bloque de comunidades analiza el componente mayor: **7 comunidades Leiden en P1 y 8 en P2**, con tablas de caracterización por atributos.
+
+## Cómo realizar la clase práctica
+
+1. Descarga uno de los cuadernos y los dos Excel. Cuando se añadan los enlaces online, también podrás abrir directamente la versión elegida en Colab.
+2. Para abrir una descarga, entra en Google Colab y selecciona **Archivo → Subir cuaderno**. Guarda una copia en tu Drive.
+3. Comprueba que el lenguaje del entorno sea **R**. Sube ambos Excel al panel **Archivos**, manteniendo sus nombres.
+4. Ejecuta las celdas en orden. En la versión para completar, escribe únicamente lo indicado en cada consigna antes de ejecutar el ejercicio.
+
+La primera celda de paquetes comprueba e instala lo necesario antes de cargarlo. Los Excel subidos al entorno de Colab son temporales: si se reinicia, tendrás que volver a subirlos.
 
 ## Material de apoyo
 
-[🎥 Ver video desde el inicio](https://www.youtube.com/watch?v=jTeJViWKDxw)
+[Ver el video desde el inicio](https://www.youtube.com/watch?v=jTeJViWKDxw).
 
-## Para la clase práctica
+## Organización
 
-1. Descarga las dos bases Excel de la clase 2.
-2. Abre el enlace de Google Colab cuando esté disponible. También puedes descargar el [cuaderno de respaldo](cuadernos/clase_mu_ch_principiantes.ipynb?raw=true) y abrirlo desde **Archivo → Subir cuaderno** en [Google Colab](https://colab.research.google.com/).
-3. Comprueba que el entorno sea **R**, sube los dos Excel al panel **Archivos** y ejecuta las celdas en orden.
+```text
+sna-musica/
+├── README.md
+├── clases/
+│   ├── clase-1.html
+│   └── clase-2.html
+├── cuadernos/
+│   ├── clase-2-resuelto.ipynb
+│   └── clase-2-para-completar.ipynb
+└── datos/
+    ├── base_mu_ch_binaria.xlsx
+    └── ego_pablo_ficticio.xlsx
+```
 
-La base **mu-ch** contiene redes de colaboración dicotomizadas para dos periodos: cada vínculo indica al menos una canción compartida. Se utiliza en los ejercicios. La red egocéntrica en torno a Pablo Chill-e es **ficticia** y se utiliza sólo como ejemplo de visualización.
+Las presentaciones HTML incluyen sus imágenes y recursos de visualización. Para verlas online, GitHub Pages debe publicar la rama correspondiente desde la raíz del repositorio. También puedes descargar cada HTML y abrirlo en tu navegador.
