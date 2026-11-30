@@ -9,7 +9,7 @@ Dos clases para introducir el análisis de redes sociales (SNA) en la investigac
 | Clase | Fecha | Contenidos | Materiales |
 |:---:|:---|:---|:---|
 | **1** | Lunes **23 de noviembre de 2026** | Música urbana chilena: categorías y redes. Mundos musicales, cooperación y convenciones. Capital social, gustos y homofilia. Conceptos básicos del SNA. | [Ver presentación](https://sebastianmunozt.github.io/sna-musica/clases/clase-1.html) · [Descargar HTML](clases/clase-1.html?raw=true) |
-| **2** | Lunes **30 de noviembre de 2026** | Bases de redes y R básico. Grafos completos y egocentrados. Componentes, grado medio y densidad. Centralidades. Homofilia por país, generación y género. Comunidades Leiden y contraste con Louvain. Comparación de P1 y P2. | [Ver presentación](https://sebastianmunozt.github.io/sna-musica/clases/clase-2.html) · [Descargar HTML](clases/clase-2.html?raw=true) · [Cuadernos](#cuadernos-de-la-clase-2) · [Bases de datos](#bases-de-datos) |
+| **2** | Lunes **30 de noviembre de 2026** | Bases de redes y R básico. Grafos completos y egocentrados. Componentes, grado medio y densidad. Centralidades. Homofilia por generación y género sexo-genérico. Comunidades Leiden y contraste con Louvain. Comparación de P1 y P2. | [Ver presentación](https://sebastianmunozt.github.io/sna-musica/clases/clase-2.html) · [Descargar HTML](clases/clase-2.html?raw=true) · [Cuadernos](#cuadernos-de-la-clase-2) · [Bases de datos](#bases-de-datos) |
 
 ## Cuadernos de la clase 2
 
