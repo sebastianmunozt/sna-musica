@@ -17,10 +17,10 @@ Dos versiones de la misma clase: la resuelta permite revisar el código y sus re
 
 | Versión | Descargar cuaderno (.ipynb) | Ejecutar online en Colab |
 |:---|:---|:---|
-| **Resuelta** | [Descargar cuaderno resuelto](cuadernos/clase-2-resuelto.ipynb?raw=true) | **Enlace pendiente** |
-| **Para completar** | [Descargar cuaderno para completar](cuadernos/clase-2-para-completar.ipynb?raw=true) | **Enlace pendiente** |
+| **Resuelta** | [Descargar cuaderno resuelto](cuadernos/clase-2-resuelto.ipynb?raw=true) | [Abrir Colab resuelto](https://colab.research.google.com/drive/1ldoio6VcMNgALIY9ep1l4rvlDKA5yaxI?usp=sharing) |
+| **Para completar** | [Descargar cuaderno para completar](cuadernos/clase-2-para-completar.ipynb?raw=true) | [Abrir Colab para completar](https://colab.research.google.com/drive/11H2YGVDtZNKw6jCgHeVLW02JXoNSEV8J?usp=sharing) |
 
-Los dos enlaces online se añadirán cuando estén disponibles las copias de Google Colab. Las descargas ya están incluidas en el repositorio.
+Ambas versiones están disponibles online en Google Colab y también pueden descargarse desde el repositorio. Los enlaces abren el cuaderno sin anclaje a una celda específica.
 
 ## Bases de datos
 
@@ -35,7 +35,7 @@ La clase conserva vínculos **binarios y no dirigidos**. La recodificación de g
 
 ## Cómo realizar la clase práctica
 
-1. Descarga uno de los cuadernos y los dos Excel. Cuando se añadan los enlaces online, también podrás abrir directamente la versión elegida en Colab.
+1. Abre la versión elegida con su enlace de Colab o descarga el cuaderno. Descarga también los dos Excel.
 2. Para abrir una descarga, entra en Google Colab y selecciona **Archivo → Subir cuaderno**. Guarda una copia en tu Drive.
 3. Comprueba que el lenguaje del entorno sea **R**. Sube ambos Excel al panel **Archivos**, manteniendo sus nombres.
 4. Ejecuta las celdas en orden. En la versión para completar, escribe únicamente lo indicado en cada consigna antes de ejecutar el ejercicio.
